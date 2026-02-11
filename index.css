@@ -1,0 +1,42 @@
+body{ background-color: rgb(197, 126, 68);
+color:rgb(23, 235, 58);
+font-family: Arial, Helvetica, sans-serif;
+
+}
+
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    align-items: center;
+    padding: 18px;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+img{ 
+    width: 140px;
+    height: 140px;
+    border-radius: 20%;
+}
+.center{
+    text-align: center;
+
+}
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+h1,a{
+    text-align: justify;
+}
+h1{
+    text-align: center;
+    margin: 5%;
+    padding: 5%;
+ }
+ h3{
+    color: brown;
+ }
